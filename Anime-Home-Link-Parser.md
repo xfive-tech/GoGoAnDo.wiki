@@ -1,1 +1,1 @@
-.
+1. URL of Anime Home Webpage goes to `anime_home_url`.
